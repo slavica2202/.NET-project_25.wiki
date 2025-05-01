@@ -21,7 +21,7 @@ Console.WriteLine(area);
 Page name: `Common-Mistakes`
 
 Example content:
-```markdown
+
 # Common Mistakes in C#
 
 - Forgetting to initialize variables
